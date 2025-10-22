@@ -1,0 +1,81 @@
+.background{
+background-image:url(backgroundimage.png);
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+ position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+}
+
+.logo{
+    background-position: center;
+    background-size: 105px;
+    position: fixed;
+    transform: translate(-50%, -268%);
+   
+    width: 222px;
+    top:76%;
+    left: 50%;
+    z-index: 1;
+    
+    
+}
+.welcome-message{
+    font-size: 1.8rem;
+    font-weight: bold;
+   position: fixed;
+    text-align: center;
+    font-family:Montserrat, sans-serif;
+    font-style: bold;
+    transform: translate(-50%, -50%);
+    width: 638px;
+    top:38%;
+    left: 50%;
+    transition: text-shadow 0.3s ease;
+    
+}
+.welcome-message:hover{
+      text-shadow:0 17px 20px #000000;
+    
+}
+nav ul{
+    display: flex;
+    justify-content:left;
+    list-style: none;
+    padding: 0;
+    margin: 0 15px;
+    
+}
+nav li{
+    margin: 0 15px;
+}
+nav a{
+    transform: translate(-50%, -50%);
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav a:hover{
+    color: #9cabbf;
+    text-shadow: 0 17px 20px #000000;
+    
+}
+.greetings{
+    font-size: -2rem;
+    color: #ffffff;
+    text-align:center;
+    margin-top: 28px;
+    font-family: 'Poppins', sans-serif; /* Or any font you prefer */
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6); /* Shadow behind each letter */
+    transition: text-shadow 0.3s ease;
+}
+
+.greetings:hover {
+    text-shadow: 0 0 12px rgba(255, 255, 255, 0.8); /* Glow effect on hover */
+}

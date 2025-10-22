@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Contact Page</title>
+        <style>
+            body{
+                background-image: url("contact(background).png");
+                font-family: Arial, sans-serif;
+                padding:20px;
+                background-size: cover;    
+                background-repeat: no-repeat;     
+            }
+            h1{
+                text-align: center;
+            }
+            form{
+               
+                max-width: 590px;
+                margin: 0 auto;
+               
+                border-radius: 10px;
+                box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+                transition: box-shadow black;
+                }
+            form:hover{
+                transform: 3s;
+            }
+            
+            label{
+                display: block;
+                margin-top: 10px;
+                font-weight: bold;
+            }
+            
+            button{
+                margin-top: 15px;
+                padding: 10px 15px;
+                background-color: #0077cc;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;     
+            }
+            button:hover{
+                background-color: blue;
+                transition: 2s;
+            }
+        </style>
+    </head>
+    <body>
+    <h1>Contact Us! </h1>
+        <form id="contact-form">
+        <label for = "name">Name</label>
+        <input type= "text" id="name" placeholder="Your name" />
+        
+        <label for = "email">Email</label>
+        <input type= "email" id="email" placeholder="Your Email Adress" />
+        
+        <label for = "message">Send a Meessage</label>
+        <textarea id= "message" rows="5" placeholder="Your Message"></textarea>
+        <button type="submit">Send!</button>
+        </form>
+        <script src="contact.js"></script>
+    </body>
+</html>

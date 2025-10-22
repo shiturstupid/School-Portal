@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background-image: url('profilebackground.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.name{
+     color: #ffffff;
+    font-weight: bold;
+    transition: color 0.3s ease;
+    }
+.name:hover{
+   color: #000000;
+    text-shadow: 0 17px 20px #ffffff; 
+}
+
+.buttons{
+    color: white;
+    border: dashed;
+    
+}
+
+.info{
+     color: white;
+    font-weight: bold;
+    transition: color 0.3s ease;
+    }
+.info:hover{
+    
+    color: #000000;
+    text-shadow: 0 17px 20px #ffffff;
+    
+}
+.student-card{
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    display: block;
+}
+
+.student-photo{
+     background-position: center;
+    background-size: 98px;
+    position: fixed;
+    transform: translate(-45%, -223%);
+    width: 217px;
+    top:74%;
+    left: 50%;
+    z-index: 1;
+    margin: 0;
+    padding: 0;
+    transition: text-shadow white;
+    
+}
+student-photo:hover{
+    transform: 3s;
+    
+}

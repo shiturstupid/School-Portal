@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" 
+              content="width=device-width,
+                       initial-scale= 1.0"/>
+        <title >Student Profile</title>
+        <link rel="stylesheet" href="profilestyle.css"/>
+    </head>
+    <body>
+        <header>
+            <h1 class="name">Student Profile</h1>
+        </header>
+        <section class="student-card">
+        <img src="profilepic.png" alt="Student Photo" class="student-photo">
+        <nav class="info">
+         <h2 id="student-name">Amina Rahimi</h2>
+            <p>Age:<span id="student-age">17</span></p>
+            <p>Grade: <span id="student-class">11</span></p></nav>
+        <div class="buttons">
+            <button id="show-email"> Show Email</button>
+            <button id="show-phone"> Show phone</button>
+            <button id="hide-contact">Hide contact Info</button>
+            
+            </div>
+            <div id="contact-info" style="display: none;">
+            <p id="email">Email: amina@example.com</p>
+            <p id="phone">Phone: +93 700 123 456</p>
+            </div>
+
+            <div class="status-section">
+                <p>Status:<span id="status">Active</span></p>
+               
+                <input type="text" id="status-input" placeholder="Enter new status">
+                <button id="update-status">Update Status</button>
+            </div>
+        </section>
+        <script src="script.js"></script>
+    </body>
+</html>
